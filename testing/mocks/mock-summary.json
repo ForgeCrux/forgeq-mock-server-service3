@@ -1,0 +1,7 @@
+{
+  "artifactId" : "forgeq-mock-server-service",
+  "status" : "SKIPPED",
+  "message" : "mockOptions.microserviceId and mockOptions.userEmail are required",
+  "endpointCount" : 0,
+  "generatedAt" : "2026-07-23T11:06:34.728652143Z"
+}
